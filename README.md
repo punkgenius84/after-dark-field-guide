@@ -2,7 +2,8 @@
 
 A free, offline survival guide. First aid and last resorts, water, food, fire, shelter, getting found, radio, power and disasters: 219 guides with 181 pictures.
 
-**Open it:** https://punkgenius84.github.io/after-dark-field-guide/
+- **On a phone:** https://punkgenius84.github.io/after-dark-field-guide/
+- **Computer app and PDFs:** https://punkgenius84.github.io/after-dark-field-guide/download/
 
 ## Put it on your phone
 - **iPhone:** open the link in Safari, tap Share, then **Add to Home Screen**.
